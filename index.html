@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doce Bordado Itu — Uniformes, Bordados e Estampas DTF</title>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5P4QLHCP');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pink:#E8386D;
+  --pink-l:#F5699A;
+  --pink-p:#FDE8EF;
+  --pink-d:#c4235c;
+  --black:#0f0f0f;
+  --dark:#161616;
+  --white:#FAFAF8;
+  --gray:#F5F3F0;
+  --gray2:#E8E5E1;
+  --text:#2a2a2a;
+  --muted:#888;
+  --r:8px;
+  --r2:16px;
+  --max:1140px;
+  --shadow:0 8px 40px rgba(0,0,0,.1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--white);color:var(--text);overflow-x:hidden}
+img{display:block;max-width:100%}
+.container{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+/* TAGS & BUTTONS */
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--pink);border:1.5px solid rgba(232,56,109,.3);padding:6px 16px;border-radius:40px;margin-bottom:24px;background:var(--pink-p)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--pink);color:#fff;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;padding:16px 32px;border-radius:var(--r);text-decoration:none;transition:all .25s;box-shadow:0 4px 20px rgba(232,56,109,.35)}
+.btn:hover{background:var(--pink-d);transform:translateY(-2px);box-shadow:0 8px 30px rgba(232,56,109,.45)}
+.btn-outline{display:inline-flex;align-items:center;gap:10px;background:transparent;color:var(--pink);font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;padding:14px 30px;border-radius:var(--r);text-decoration:none;border:2px solid var(--pink);transition:all .25s}
+.btn-outline:hover{background:var(--pink);color:#fff}
+
+/* HEADER */
+header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(250,250,248,.96);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--gray2);padding:14px 0;transition:box-shadow .2s}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-family:'Playfair Display',serif;font-size:21px;color:var(--black);text-decoration:none;letter-spacing:-.01em}
+.logo span{color:var(--pink)}
+.hnav{display:flex;align-items:center;gap:28px}
+.hnav a{font-size:14px;color:var(--text);text-decoration:none;font-weight:500;transition:color .15s}
+.hnav a:hover{color:var(--pink)}
+.hcta{font-size:14px;font-weight:600;color:#fff;text-decoration:none;background:var(--pink);padding:10px 22px;border-radius:var(--r);transition:all .15s;box-shadow:0 4px 16px rgba(232,56,109,.3)}
+.hcta:hover{background:var(--pink-d);transform:translateY(-1px)}
+
+/* ===== HERO ===== */
+.hero{min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;position:relative;overflow:hidden;background:linear-gradient(135deg,#fff9fb 0%,var(--white) 60%,#fff0f5 100%)}
+.hero::before{content:'';position:absolute;top:-300px;right:-200px;width:800px;height:800px;background:radial-gradient(circle,rgba(232,56,109,.08) 0%,transparent 65%);pointer-events:none}
+.hero-in{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:64px;position:relative;z-index:1}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--pink);margin-bottom:20px;display:flex;align-items:center;gap:8px}
+.eyebrow::before{content:'';width:24px;height:2px;background:var(--pink);border-radius:2px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(38px,5vw,62px);line-height:1.08;color:var(--black);margin-bottom:24px;letter-spacing:-.02em}
+.hero h1 em{font-style:italic;color:var(--pink)}
+.hero-desc{font-size:17px;color:#555;line-height:1.75;margin-bottom:36px;max-width:480px}
+.checks{display:flex;flex-direction:column;gap:12px;margin-bottom:44px;list-style:none}
+.checks li{display:flex;align-items:center;gap:12px;font-size:15px;color:var(--text);font-weight:500}
+.checks li svg{flex-shrink:0;color:var(--pink)}
+.hero-btns{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.hero-trust{display:flex;align-items:center;gap:12px;margin-top:36px;padding-top:28px;border-top:1px solid var(--gray2)}
+.hero-trust-avatars{display:flex}
+.hero-trust-avatars img{width:36px;height:36px;border-radius:50%;border:2.5px solid var(--white);margin-left:-10px;object-fit:cover}
+.hero-trust-avatars img:first-child{margin-left:0}
+.hero-trust-text{font-size:13px;color:#666}
+.hero-trust-text strong{color:var(--text);font-weight:600}
+
+/* HERO VISUAL */
+.hero-vis{position:relative}
+.hero-img-main{width:100%;height:520px;object-fit:cover;border-radius:24px;box-shadow:0 24px 80px rgba(0,0,0,.15)}
+.hero-badge{position:absolute;top:28px;left:-20px;background:#fff;border:1px solid var(--gray2);border-radius:14px;padding:14px 18px;box-shadow:0 8px 32px rgba(0,0,0,.1);display:flex;align-items:center;gap:10px;animation:fup .8s ease forwards .3s;opacity:0}
+.hero-badge-icon{font-size:24px}
+.hero-badge-text{font-size:12px;color:var(--muted)}
+.hero-badge-text strong{display:block;font-size:14px;color:var(--text);font-weight:600}
+.hero-stat-box{position:absolute;bottom:32px;right:-20px;background:var(--pink);color:#fff;border-radius:14px;padding:16px 20px;box-shadow:0 8px 32px rgba(232,56,109,.35);animation:fup .8s ease forwards .6s;opacity:0}
+.hero-stat-box .sn{font-family:'Playfair Display',serif;font-size:32px;font-weight:700;line-height:1}
+.hero-stat-box .sl{font-size:12px;opacity:.85;margin-top:4px}
+.hero-mini-img{position:absolute;bottom:-20px;left:30px;width:140px;height:140px;object-fit:cover;border-radius:16px;border:4px solid var(--white);box-shadow:0 8px 32px rgba(0,0,0,.12);animation:fup .8s ease forwards .5s;opacity:0}
+@keyframes fup{to{opacity:1;transform:translateY(0)}}
+
+/* ===== RIBBON ===== */
+.ribbon{background:var(--pink);padding:14px 0;overflow:hidden;white-space:nowrap}
+.ribbon-track{display:flex;gap:40px;animation:scroll 20s linear infinite}
+.ribbon-track span{font-size:13px;font-weight:600;color:rgba(255,255,255,.9);letter-spacing:.08em;text-transform:uppercase;display:flex;align-items:center;gap:16px;flex-shrink:0}
+.ribbon-track span::after{content:'✦';color:rgba(255,255,255,.5)}
+@keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ===== SECTIONS ===== */
+section{padding:100px 0}
+.sh{text-align:center;margin-bottom:72px}
+.sh h2{font-family:'Playfair Display',serif;font-size:clamp(30px,4vw,46px);color:var(--black);margin-bottom:16px;line-height:1.15;letter-spacing:-.02em}
+.sh p{font-size:17px;color:#666;max-width:560px;margin:0 auto;line-height:1.75}
+
+/* ===== GALERIA ===== */
+.galeria{background:var(--gray)}
+.gal-grid{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:auto auto;gap:12px}
+.gal-item{overflow:hidden;border-radius:var(--r2);position:relative}
+.gal-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.gal-item:hover img{transform:scale(1.04)}
+.gal-item:nth-child(1){grid-row:1/3;height:500px}
+.gal-item:nth-child(2),.gal-item:nth-child(3),.gal-item:nth-child(4),.gal-item:nth-child(5){height:244px}
+.gal-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.5) 0%,transparent 50%);opacity:0;transition:opacity .3s}
+.gal-item:hover .gal-overlay{opacity:1}
+.gal-label{position:absolute;bottom:16px;left:16px;color:#fff;font-size:13px;font-weight:600;letter-spacing:.04em;transform:translateY(8px);opacity:0;transition:all .3s}
+.gal-item:hover .gal-label{transform:translateY(0);opacity:1}
+
+/* ===== SOBRE ===== */
+.sobre{background:var(--black)}
+.sobre-in{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.sobre-img-wrap{position:relative}
+.sobre-img{width:100%;height:500px;object-fit:cover;border-radius:var(--r2);box-shadow:0 24px 80px rgba(0,0,0,.3)}
+.sobre-img-accent{position:absolute;bottom:-20px;right:-20px;width:160px;height:160px;object-fit:cover;border-radius:var(--r2);border:4px solid var(--black);box-shadow:0 8px 32px rgba(0,0,0,.4)}
+.sobre-in .tag{border-color:rgba(232,56,109,.4);background:rgba(232,56,109,.1)}
+.sobre-in h2{font-family:'Playfair Display',serif;font-size:clamp(28px,3.5vw,44px);color:#fff;line-height:1.18;margin-bottom:24px;letter-spacing:-.02em}
+.sobre-in h2 em{font-style:italic;color:var(--pink-l)}
+.sobre-in>div>p{font-size:16px;color:#aaa;line-height:1.85;margin-bottom:36px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:40px}
+.stat{border-top:1px solid #2a2a2a;padding-top:20px}
+.snum{font-family:'Playfair Display',serif;font-size:40px;color:var(--pink-l);line-height:1;margin-bottom:6px}
+.slabel{font-size:12px;color:#555;letter-spacing:.06em;text-transform:uppercase}
+.sobre-feats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sbox{background:#1e1e1e;border:1px solid #2a2a2a;border-radius:var(--r);padding:22px 18px;transition:border-color .2s,background .2s}
+.sbox:hover{border-color:var(--pink);background:#221018}
+.sbox:first-child{grid-column:1/-1}
+.sbox-icon{font-size:22px;margin-bottom:10px}
+.sbox h4{font-size:14px;color:#fff;margin-bottom:6px;font-weight:600}
+.sbox p{font-size:13px;color:#666;line-height:1.6}
+
+/* ===== SERVIÇOS ===== */
+.srv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.sc{border:1px solid var(--gray2);border-radius:var(--r2);overflow:hidden;transition:border-color .25s,box-shadow .25s,transform .25s;background:var(--white);position:relative}
+.sc:hover{border-color:var(--pink-l);box-shadow:0 12px 48px rgba(232,56,109,.12);transform:translateY(-6px)}
+.sc-img{height:200px;overflow:hidden;position:relative}
+.sc-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.sc:hover .sc-img img{transform:scale(1.06)}
+.sc-img-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 40%,rgba(0,0,0,.4))}
+.sc-body{padding:28px 24px}
+.sc-icon{font-size:28px;margin-bottom:14px;display:block}
+.sc h3{font-family:'Playfair Display',serif;font-size:20px;color:var(--black);margin-bottom:10px;line-height:1.3}
+.sc p{font-size:14px;color:#666;line-height:1.75;margin-bottom:18px}
+.sc-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.stag{font-size:11px;background:var(--pink-p);color:var(--pink);padding:4px 10px;border-radius:40px;font-weight:600}
+.sc-link{font-size:13px;color:var(--pink);font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:6px;transition:gap .15s}
+.sc-link:hover{gap:10px}
+
+/* ===== PROCESSO ===== */
+.proc{background:var(--black)}
+.proc .sh h2{color:#fff}
+.proc .sh p{color:#888}
+.proc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.proc-grid::before{content:'';position:absolute;top:36px;left:calc(12.5%);right:calc(12.5%);height:1px;background:linear-gradient(to right,transparent,#333,#333,#333,transparent)}
+.pstep{text-align:center;padding:0 20px;position:relative}
+.pstep-num{width:72px;height:72px;border-radius:50%;background:#1e1e1e;border:1px solid #333;color:var(--pink-l);font-family:'Playfair Display',serif;font-size:24px;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 24px;position:relative;z-index:1;transition:background .2s,border-color .2s}
+.pstep:hover .pstep-num{background:#2a1018;border-color:var(--pink)}
+.pstep h4{font-size:15px;font-weight:600;color:#fff;margin-bottom:10px}
+.pstep p{font-size:13px;color:#666;line-height:1.6}
+
+/* ===== DIFERENCIAIS ===== */
+.dif{background:var(--gray)}
+.dif-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.di{text-align:center;padding:36px 16px 32px;background:var(--white);border-radius:var(--r2);border:1px solid var(--gray2);transition:border-color .2s,box-shadow .2s,transform .2s}
+.di:hover{border-color:var(--pink-l);box-shadow:0 8px 32px rgba(232,56,109,.1);transform:translateY(-4px)}
+.di-icon{font-size:36px;margin-bottom:16px;display:block}
+.di h4{font-size:14px;font-weight:600;color:var(--black);margin-bottom:8px;line-height:1.3}
+.di p{font-size:12px;color:var(--muted);line-height:1.6}
+
+/* ===== PARA QUEM ===== */
+.pq-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pqc{border-radius:var(--r2);overflow:hidden;position:relative;cursor:pointer}
+.pqc img{width:100%;height:260px;object-fit:cover;transition:transform .5s ease;display:block}
+.pqc:hover img{transform:scale(1.06)}
+.pqc-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.75) 0%,rgba(0,0,0,.1) 60%);display:flex;flex-direction:column;justify-content:flex-end;padding:24px 20px;transition:background .3s}
+.pqc:hover .pqc-overlay{background:linear-gradient(to top,rgba(232,56,109,.85) 0%,rgba(0,0,0,.1) 60%)}
+.pqc-icon{font-size:28px;margin-bottom:8px}
+.pqc h4{font-size:16px;font-weight:600;color:#fff;line-height:1.3}
+
+/* ===== DEPOIMENTOS ===== */
+.dep{background:var(--black)}
+.dep .sh h2{color:#fff}
+.dep .sh p{color:#888}
+.dep-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.dc{background:#181818;border:1px solid #222;border-radius:var(--r2);padding:36px 32px;transition:border-color .2s}
+.dc:hover{border-color:#333}
+.dc-stars{color:var(--pink);font-size:16px;margin-bottom:20px;letter-spacing:3px}
+.dc-text{font-size:16px;color:#ccc;line-height:1.8;margin-bottom:28px;font-style:italic}
+.dc-author{display:flex;align-items:center;gap:14px}
+.dc-author img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid #333}
+.dc-name{font-size:14px;color:#fff;font-weight:600}
+.dc-role{font-size:12px;color:#555;margin-top:2px}
+
+/* ===== CTA FINAL ===== */
+.cta-f{position:relative;padding:120px 0;text-align:center;overflow:hidden}
+.cta-f-bg{position:absolute;inset:0;background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1600&q=80');background-size:cover;background-position:center}
+.cta-f-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(232,56,109,.95) 0%,rgba(140,20,60,.97) 100%)}
+.cta-f-in{position:relative;z-index:1}
+.cta-f h2{font-family:'Playfair Display',serif;font-size:clamp(32px,5vw,56px);color:#fff;margin-bottom:16px;line-height:1.15;letter-spacing:-.02em}
+.cta-f p{font-size:18px;color:rgba(255,255,255,.82);margin-bottom:44px;max-width:540px;margin-left:auto;margin-right:auto;line-height:1.7}
+.btn-lg{display:inline-flex;align-items:center;gap:12px;background:#fff;color:var(--pink);font-size:16px;font-weight:700;padding:20px 44px;border-radius:var(--r);text-decoration:none;transition:all .2s;box-shadow:0 8px 40px rgba(0,0,0,.25)}
+.btn-lg:hover{transform:translateY(-3px);box-shadow:0 16px 48px rgba(0,0,0,.3)}
+.cta-note{font-size:13px;color:rgba(255,255,255,.6);margin-top:20px}
+
+/* ===== FOOTER ===== */
+footer{background:var(--black);border-top:1px solid #1a1a1a;padding:48px 0}
+.footer-in{display:grid;grid-template-columns:2fr 1fr 1fr;gap:48px;margin-bottom:40px}
+.flogo{font-family:'Playfair Display',serif;font-size:22px;color:#fff;margin-bottom:12px}
+.flogo span{color:var(--pink-l)}
+.fdesc{font-size:14px;color:#555;line-height:1.7;max-width:300px}
+.fcol h5{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#444;margin-bottom:16px}
+.fcol a{display:block;font-size:14px;color:#555;text-decoration:none;margin-bottom:10px;transition:color .15s}
+.fcol a:hover{color:var(--pink-l)}
+.footer-bottom{border-top:1px solid #1a1a1a;padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.fcp{font-size:13px;color:#333}
+.fcp a{color:var(--pink-l);text-decoration:none}
+
+/* ===== WA FLOAT ===== */
+.waf{position:fixed;bottom:28px;right:28px;z-index:200;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 24px rgba(37,211,102,.45);text-decoration:none;transition:all .2s}
+.waf:hover{transform:scale(1.1) translateY(-2px);box-shadow:0 8px 36px rgba(37,211,102,.55)}
+.waf-pulse{position:absolute;width:100%;height:100%;border-radius:50%;background:#25D366;animation:pulse 2s ease infinite;opacity:.5}
+@keyframes pulse{0%{transform:scale(1);opacity:.5}70%{transform:scale(1.5);opacity:0}100%{transform:scale(1.5);opacity:0}}
+
+/* ===== FADE ANIM ===== */
+.fi-anim{opacity:0;transform:translateY(28px);transition:opacity .65s ease,transform .65s ease}
+.fi-anim.visible{opacity:1;transform:translateY(0)}
+.fi-anim-delay-1{transition-delay:.1s}
+.fi-anim-delay-2{transition-delay:.2s}
+.fi-anim-delay-3{transition-delay:.3s}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1024px){
+  .hero-vis .hero-badge{left:0}
+  .hero-vis .hero-stat-box{right:0}
+}
+@media(max-width:900px){
+  .hero-in{grid-template-columns:1fr;gap:48px}
+  .hero-vis{display:none}
+  .sobre-in{grid-template-columns:1fr;gap:48px}
+  .sobre-img-wrap{order:-1}
+  .srv-grid{grid-template-columns:1fr 1fr}
+  .dif-grid{grid-template-columns:repeat(3,1fr)}
+  .pq-grid{grid-template-columns:repeat(2,1fr)}
+  .dep-grid{grid-template-columns:1fr}
+  .gal-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .gal-item:nth-child(1){grid-row:auto;height:280px}
+  .gal-item{height:200px!important}
+  .proc-grid{grid-template-columns:repeat(2,1fr);gap:32px}
+  .proc-grid::before{display:none}
+  .footer-in{grid-template-columns:1fr 1fr;gap:32px}
+  .hnav{display:none}
+}
+@media(max-width:600px){
+  section{padding:72px 0}
+  .srv-grid{grid-template-columns:1fr}
+  .dif-grid{grid-template-columns:repeat(2,1fr)}
+  .pq-grid{grid-template-columns:1fr 1fr}
+  .stats{gap:12px}
+  .snum{font-size:32px}
+  .gal-grid{grid-template-columns:1fr}
+  .footer-in{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5P4QLHCP" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<!-- HEADER -->
+<header id="hdr">
+  <div class="container">
+    <div class="hd">
+      <a href="#" class="logo">Doce<span>Bordado</span></a>
+      <nav class="hnav">
+        <a href="#servicos">Serviços</a>
+        <a href="#galeria">Trabalhos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#depoimentos">Avaliações</a>
+      </nav>
+      <a href="https://wa.me/5511996389291?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%2C%20por%20favor." class="hcta" target="_blank" rel="noopener">Pedir orçamento</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-in">
+      <div>
+        <p class="eyebrow">Itu, SP · Desde o primeiro ponto</p>
+        <h1>Uniformes e <em>bordados</em> que valorizam sua marca</h1>
+        <p class="hero-desc">Produção profissional de uniformes, bordados e estampas DTF com acabamento impecável e entrega rápida. Transforme sua identidade visual em peças que impressionam.</p>
+        <ul class="checks">
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Produção 100% personalizada
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Materiais premium, acabamento impecável
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Atendimento ágil pelo WhatsApp
+          </li>
+        </ul>
+        <div class="hero-btns">
+          <a href="https://wa.me/5511996389291?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%2C%20por%20favor." class="btn" target="_blank" rel="noopener">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Solicitar orçamento
+          </a>
+          <a href="#galeria" class="btn-outline">Ver nossos trabalhos</a>
+        </div>
+        <div class="hero-trust">
+          <div class="hero-trust-avatars">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=80&q=80" alt="">
+            <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=80&q=80" alt="">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=80&q=80" alt="">
+          </div>
+          <div class="hero-trust-text">
+            <strong>+500 clientes satisfeitos</strong><br>
+            ★★★★★ nota 5.0 no Google
+          </div>
+        </div>
+      </div>
+      <div class="hero-vis">
+        <div class="hero-badge">
+          <div class="hero-badge-icon">🏆</div>
+          <div class="hero-badge-text">
+            <strong>Qualidade garantida</strong>
+            Acabamento premium
+          </div>
+        </div>
+        <img class="hero-img-main" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=720&q=85" alt="Bordado profissional em tecido">
+        <img class="hero-mini-img" src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=300&q=80" alt="Uniformes coloridos">
+        <div class="hero-stat-box">
+          <div class="sn">100%</div>
+          <div class="sl">Personalizado</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RIBBON -->
+<div class="ribbon">
+  <div class="ribbon-track">
+    <span>Bordados Profissionais</span>
+    <span>Impressão DTF</span>
+    <span>Uniformes sob medida</span>
+    <span>Adesivos DTF UV</span>
+    <span>Estampas Personalizadas</span>
+    <span>Entrega Ágil</span>
+    <span>Bordados Profissionais</span>
+    <span>Impressão DTF</span>
+    <span>Uniformes sob medida</span>
+    <span>Adesivos DTF UV</span>
+    <span>Estampas Personalizadas</span>
+    <span>Entrega Ágil</span>
+  </div>
+</div>
+
+<!-- GALERIA -->
+<section class="galeria" id="galeria">
+  <div class="container">
+    <div class="sh fi-anim">
+      <span class="tag">✦ Nosso trabalho</span>
+      <h2>Cada peça conta uma história</h2>
+      <p>Do bordado artesanal à estampa digital — qualidade visível em cada detalhe.</p>
+    </div>
+    <div class="gal-grid fi-anim">
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?auto=format&fit=crop&w=800&q=85" alt="Bordado colorido em tecido">
+        <div class="gal-overlay"></div>
+        <div class="gal-label">Bordados Artísticos</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1562813733-b31f71025d54?auto=format&fit=crop&w=600&q=85" alt="Estampa DTF em camiseta">
+        <div class="gal-overlay"></div>
+        <div class="gal-label">Impressão DTF</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=600&q=85" alt="Camisetas uniformes coloridas">
+        <div class="gal-overlay"></div>
+        <div class="gal-label">Uniformes Coloridos</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=600&q=85" alt="Roupas personalizadas">
+        <div class="gal-overlay"></div>
+        <div class="gal-label">Personalizações</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=600&q=85" alt="Uniforme corporativo">
+        <div class="gal-overlay"></div>
+        <div class="gal-label">Uniformes Corporativos</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sobre" id="sobre">
+  <div class="container">
+    <div class="sobre-in fi-anim">
+      <div class="sobre-img-wrap">
+        <img class="sobre-img" src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=700&q=85" alt="Atelier de bordado Doce Bordado Itu">
+        <img class="sobre-img-accent" src="https://images.unsplash.com/photo-1594938298603-c8148c4b5c5a?auto=format&fit=crop&w=300&q=80" alt="Detalhe de bordado">
+      </div>
+      <div>
+        <span class="tag">Sobre nós</span>
+        <h2>Cada peça produzida com <em>atenção, tecnologia</em> e cuidado artesanal</h2>
+        <p>Na Doce Bordado Itu, trabalhamos com empresas, equipes e profissionais que querem uniformes de qualidade, durabilidade e presença visual forte. Combinamos tecnologia moderna com o cuidado de quem leva o trabalho a sério.</p>
+        <div class="stats">
+          <div class="stat"><div class="snum">500+</div><div class="slabel">Clientes atendidos</div></div>
+          <div class="stat"><div class="snum">5+</div><div class="slabel">Serviços</div></div>
+          <div class="stat"><div class="snum">ITU</div><div class="slabel">& região SP</div></div>
+        </div>
+        <div class="sobre-feats">
+          <div class="sbox"><div class="sbox-icon">🏆</div><h4>Qualidade comprovada</h4><p>Materiais premium e controle rigoroso em cada peça produzida.</p></div>
+          <div class="sbox"><div class="sbox-icon">⚡</div><h4>Entrega ágil</h4><p>Produção rápida sem abrir mão da qualidade.</p></div>
+          <div class="sbox"><div class="sbox-icon">🤝</div><h4>Atendimento próximo</h4><p>Suporte humanizado do pedido à entrega.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section style="background:var(--white)" id="servicos">
+  <div class="container">
+    <div class="sh fi-anim">
+      <span class="tag">✦ Nossos serviços</span>
+      <h2>Tudo que sua marca precisa em um só lugar</h2>
+      <p>Do uniforme corporativo à estampa personalizada, entregamos qualidade em cada detalhe.</p>
+    </div>
+    <div class="srv-grid">
+      <div class="sc fi-anim">
+        <div class="sc-img">
+          <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=600&q=80" alt="Produção de uniformes">
+          <div class="sc-img-overlay"></div>
+        </div>
+        <div class="sc-body">
+          <span class="sc-icon">👕</span>
+          <h3>Produção de Uniformes</h3>
+          <p>Uniformes que representam sua marca com profissionalismo. Camisetas, polos, jalecos e uniformes industriais com personalização completa.</p>
+          <div class="sc-tags"><span class="stag">Empresarial</span><span class="stag">Industrial</span><span class="stag">Equipes</span></div>
+          <a href="https://wa.me/5511996389291?text=Ol%C3%A1!%20Gostaria%20de%20uniformes%20personalizados." class="sc-link" target="_blank">Solicitar orçamento →</a>
+        </div>
+      </div>
+      <div class="sc fi-anim fi-anim-delay-1">
+        <div class="sc-img">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=600&q=80" alt="Bordados profissionais">
+          <div class="sc-img-overlay"></div>
+        </div>
+        <div class="sc-body">
+          <span class="sc-icon">🧵</span>
+          <h3>Bordados Profissionais</h3>
+          <p>A forma mais elegante e resistente de personalização. Alta definição, não desbota com lavagem e acabamento premium — ideal para logos e nomes.</p>
+          <div class="sc-tags"><span class="stag">Premium</span><span class="stag">Logos</span><span class="stag">Resistente</span></div>
+          <a href="https://wa.me/5511996389291?text=Ol%C3%A1!%20Gostaria%20de%20bordados%20profissionais." class="sc-link" target="_blank">Solicitar orçamento →</a>
+        </div>
+      </div>
+      <div class="sc fi-anim fi-anim-delay-2">
+        <div class="sc-img">
+          <img src="https://images.unsplash.com/photo-1562813733-b31f71025d54?auto=format&fit=crop&w=600&q=80" alt="Impressão DTF">
+          <div class="sc-img-overlay"></div>
+        </div>
+        <div class="sc-body">
+          <span class="sc-icon">🎨</span>
+          <h3>Impressão DTF</h3>
+          <p>Tecnologia moderna para estampas com cores vibrantes, toque macio e excelente durabilidade. Funciona em diversos tipos de tecido.</p>
+          <div class="sc-tags"><span class="stag">Alta definição</span><span class="stag">Colorido</span><span class="stag">Durável</span></div>
+          <a href="https://wa.me/5511996389291?text=Ol%C3%A1!%20Gostaria%20de%20impress%C3%A3o%20DTF." class="sc-link" target="_blank">Solicitar orçamento →</a>
+        </div>
+      </div>
+      <div class="sc fi-anim">
+        <div class="sc-img">
+          <img src="https://images.unsplash.com/photo-1592494604881-64b93b8e07bf?auto=format&fit=crop&w=600&q=80" alt="Adesivo DTF UV">
+          <div class="sc-img-overlay"></div>
+        </div>
+        <div class="sc-body">
+          <span class="sc-icon">🏷️</span>
+          <h3>Adesivo DTF (UV)</h3>
+          <p>Leve sua marca para além do tecido. Aplicação em vidro, plástico, metal e mais. Alta resistência para brindes e identidade visual da sua empresa.</p>
+          <div class="sc-tags"><span class="stag">Brindes</span><span class="stag">Versátil</span><span class="stag">Resistente</span></div>
+          <a href="https://wa.me/5511996389291?text=Ol%C3%A1!%20Gostaria%20de%20adesivo%20DTF." class="sc-link" target="_blank">Solicitar orçamento →</a>
+        </div>
+      </div>
+      <div class="sc fi-anim fi-anim-delay-1">
+        <div class="sc-img">
+          <img src="https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=600&q=80" alt="Estampa personalizada">
+          <div class="sc-img-overlay"></div>
+        </div>
+        <div class="sc-body">
+          <span class="sc-icon">✨</span>
+          <h3>Estampa DTF Personalizada</h3>
+          <p>Transforme qualquer ideia em uma estampa única. Personalização sob demanda para marcas, eventos e equipes — em qualquer escala.</p>
+          <div class="sc-tags"><span class="stag">Sob demanda</span><span class="stag">Eventos</span><span class="stag">Marcas</span></div>
+          <a href="https://wa.me/5511996389291?text=Ol%C3%A1!%20Gostaria%20de%20estampa%20personalizada." class="sc-link" target="_blank">Solicitar orçamento →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="proc">
+  <div class="container">
+    <div class="sh fi-anim">
+      <span class="tag" style="background:rgba(232,56,109,.1);border-color:rgba(232,56,109,.3)">✦ Como funciona</span>
+      <h2>Do pedido à entrega</h2>
+      <p>Processo simples, transparente e ágil para você ter sua peça perfeita.</p>
+    </div>
+    <div class="proc-grid fi-anim">
+      <div class="pstep">
+        <div class="pstep-num">01</div>
+        <h4>Você entra em contato</h4>
+        <p>Nos chame pelo WhatsApp e conte o que precisa — tipo de peça, quantidade e prazo.</p>
+      </div>
+      <div class="pstep">
+        <div class="pstep-num">02</div>
+        <h4>Orçamento gratuito</h4>
+        <p>Enviamos seu orçamento detalhado sem compromisso, rápido e transparente.</p>
+      </div>
+      <div class="pstep">
+        <div class="pstep-num">03</div>
+        <h4>Produção com cuidado</h4>
+        <p>Sua peça entra em produção com os melhores materiais e controle de qualidade rigoroso.</p>
+      </div>
+      <div class="pstep">
+        <div class="pstep-num">04</div>
+        <h4>Entrega garantida</h4>
+        <p>Receba suas peças no prazo combinado. Satisfação garantida em cada pedido.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section class="dif">
+  <div class="container">
+    <div class="sh fi-anim">
+      <span class="tag">✦ Por que escolher</span>
+      <h2>O que nos diferencia</h2>
+      <p>Compromisso com qualidade em cada ponto, em cada peça.</p>
+    </div>
+    <div class="dif-grid fi-anim">
+      <div class="di">
+        <span class="di-icon">✨</span>
+        <h4>Qualidade profissional</h4>
+        <p>Materiais premium em cada peça produzida</p>
+      </div>
+      <div class="di">
+        <span class="di-icon">⚡</span>
+        <h4>Produção ágil</h4>
+        <p>Sob demanda com prazo sempre cumprido</p>
+      </div>
+      <div class="di">
+        <span class="di-icon">🎯</span>
+        <h4>Personalização total</h4>
+        <p>Do zero, exatamente do seu jeito</p>
+      </div>
+      <div class="di">
+        <span class="di-icon">🤝</span>
+        <h4>Atendimento humano</h4>
+        <p>Próximo, atencioso e sem enrolação</p>
+      </div>
+      <div class="di">
+        <span class="di-icon">💼</span>
+        <h4>Escala para empresas</h4>
+        <p>Do pequeno ao grande pedido</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUEM -->
+<section style="background:var(--white)">
+  <div class="container">
+    <div class="sh fi-anim">
+      <span class="tag">✦ Para quem é</span>
+      <h2>Feito para quem leva a marca a sério</h2>
+      <p>Atendemos desde o pequeno empreendedor até grandes equipes corporativas.</p>
+    </div>
+    <div class="pq-grid fi-anim">
+      <div class="pqc">
+        <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=500&q=80" alt="Empresas e comércios">
+        <div class="pqc-overlay">
+          <div class="pqc-icon">🏢</div>
+          <h4>Empresas e comércios</h4>
+        </div>
+      </div>
+      <div class="pqc">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=500&q=80" alt="Equipes e profissionais">
+        <div class="pqc-overlay">
+          <div class="pqc-icon">👥</div>
+          <h4>Equipes e profissionais</h4>
+        </div>
+      </div>
+      <div class="pqc">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=500&q=80" alt="Marcas de roupa">
+        <div class="pqc-overlay">
+          <div class="pqc-icon">👗</div>
+          <h4>Marcas de roupa</h4>
+        </div>
+      </div>
+      <div class="pqc">
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=500&q=80" alt="Eventos e ações promocionais">
+        <div class="pqc-overlay">
+          <div class="pqc-icon">🎉</div>
+          <h4>Eventos e ações promocionais</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="dep" id="depoimentos">
+  <div class="container">
+    <div class="sh fi-anim">
+      <span class="tag" style="background:rgba(232,56,109,.1);border-color:rgba(232,56,109,.3)">✦ Depoimentos</span>
+      <h2>O que nossos clientes dizem</h2>
+      <p>Resultados reais de quem já confiou na Doce Bordado.</p>
+    </div>
+    <div class="dep-grid fi-anim">
+      <div class="dc">
+        <div class="dc-stars">★★★★★</div>
+        <p class="dc-text">"Qualidade impecável e entrega rápida! Nossos uniformes ficaram perfeitos. A equipe toda amou o resultado — superou todas as expectativas."</p>
+        <div class="dc-author">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=80&q=80" alt="Ana S.">
+          <div>
+            <div class="dc-name">Ana Silva</div>
+            <div class="dc-role">Proprietária · Loja de Roupas, Itu</div>
+          </div>
+        </div>
+      </div>
+      <div class="dc">
+        <div class="dc-stars">★★★★★</div>
+        <p class="dc-text">"Estampa DTF com cores vivas e acabamento profissional. Fizemos os uniformes da nossa equipe e o impacto visual foi incrível. Recomendo a todos!"</p>
+        <div class="dc-author">
+          <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=80&q=80" alt="Carlos M.">
+          <div>
+            <div class="dc-name">Carlos Mendes</div>
+            <div class="dc-role">Gerente · Empresa de Serviços, SP</div>
+          </div>
+        </div>
+      </div>
+      <div class="dc">
+        <div class="dc-stars">★★★★★</div>
+        <p class="dc-text">"Atendimento excepcional do início ao fim. Pediram os uniformes para nossa equipe de eventos e o prazo foi cumprido à risca. Material de primeira qualidade."</p>
+        <div class="dc-author">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=80&q=80" alt="Fernanda R.">
+          <div>
+            <div class="dc-name">Fernanda Rocha</div>
+            <div class="dc-role">Coordenadora · Agência de Eventos, Itu</div>
+          </div>
+        </div>
+      </div>
+      <div class="dc">
+        <div class="dc-stars">★★★★★</div>
+        <p class="dc-text">"Os bordados ficaram perfeitos — detalhes nítidos e o logo ficou idêntico ao original. Já fiz mais de 3 pedidos e sempre voltarei. Melhor custo-benefício da região."</p>
+        <div class="dc-author">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=80&q=80" alt="Rafael T.">
+          <div>
+            <div class="dc-name">Rafael Torres</div>
+            <div class="dc-role">Empreendedor · Comércio Local, Itu</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-f">
+  <div class="cta-f-bg"></div>
+  <div class="container">
+    <div class="cta-f-in fi-anim">
+      <h2>Sua marca merece mais do que<br>um uniforme comum</h2>
+      <p>Invista em qualidade, presença visual e profissionalismo com a Doce Bordado Itu. Orçamento rápido e sem compromisso.</p>
+      <a href="https://wa.me/5511996389291?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%2C%20por%20favor." class="btn-lg" target="_blank" rel="noopener">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Falar agora pelo WhatsApp
+      </a>
+      <p class="cta-note">Atendimento rápido · Sem compromisso · Orçamento gratuito</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-in">
+      <div>
+        <div class="flogo">Doce<span>Bordado</span> Itu</div>
+        <p class="fdesc">Produção profissional de uniformes, bordados e estampas DTF em Itu e região. Qualidade, agilidade e atendimento humanizado.</p>
+      </div>
+      <div class="fcol">
+        <h5>Serviços</h5>
+        <a href="#servicos">Produção de Uniformes</a>
+        <a href="#servicos">Bordados Profissionais</a>
+        <a href="#servicos">Impressão DTF</a>
+        <a href="#servicos">Adesivo DTF (UV)</a>
+        <a href="#servicos">Estampas Personalizadas</a>
+      </div>
+      <div class="fcol">
+        <h5>Contato</h5>
+        <a href="mailto:Contato@docebordadoitu.com.br">Contato@docebordadoitu.com.br</a>
+        <a href="https://wa.me/5511996389291" target="_blank">(11) 99638-9291</a>
+        <a href="#">Itu, São Paulo</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="fcp">© 2026 Doce Bordado Itu. Todos os direitos reservados.</p>
+      <p class="fcp">Desenvolvido por <a href="#">GM Marketing</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- WA FLOAT -->
+<a href="https://wa.me/5511996389291?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%2C%20por%20favor." class="waf" target="_blank" rel="noopener" title="Falar no WhatsApp">
+  <div class="waf-pulse"></div>
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+// Scroll animations
+const obs = new IntersectionObserver(e => e.forEach(x => {
+  if(x.isIntersecting){x.target.classList.add('visible');obs.unobserve(x.target)}
+}), {threshold:.1});
+document.querySelectorAll('.fi-anim').forEach(el => obs.observe(el));
+
+// Header shadow on scroll
+window.addEventListener('scroll', () => {
+  document.getElementById('hdr').style.boxShadow = window.scrollY > 10 ? '0 2px 24px rgba(0,0,0,.08)' : 'none';
+});
+</script>
+</body>
+</html>
